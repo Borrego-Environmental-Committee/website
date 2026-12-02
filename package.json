@@ -7,8 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "verify": "node scripts/verify-build.mjs",
-    "email:preview": "node scripts/build-email-preview.mjs"
+    "verify": "node scripts/verify-build.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.6",

@@ -2,9 +2,9 @@
 import Base from '../layouts/Base.astro';
 import { path } from '../lib/paths';
 ---
-<Base title="Page not found" canonicalPath={path('404.html')}>
-  <div class="shell page-space">
+<Base title="Page not found">
+  <div class="shell reading page-space">
     <h1>Page not found</h1>
-    <p><a class="text-link" href={path()}>Return to the homepage</a></p>
+    <p><a href={path()}>Return to the homepage</a></p>
   </div>
 </Base>

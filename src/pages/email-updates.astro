@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import { path } from '../lib/paths';
+---
+<Base title="Email Updates" description="Read the Borrego Environmental Committee’s public email archive.">
+  <div class="shell reading page-space archive">
+    <h1>Email Updates</h1>
+    <ul class="archive-index" aria-label="Jump to an update">
+      <li><a href="#2026-11-26">November 26, 2026 · Environmental Committee Weeding Update</a></li>
+      <li><a href="#2026-11-25">November 25, 2026 · Environmental Committee Update</a></li>
+    </ul>
+
+    <article id="2026-11-26" aria-labelledby="weeding-update-title">
+      <time datetime="2026-11-26">November 26, 2026</time>
+      <h2 id="weeding-update-title">Environmental Committee Weeding Update</h2>
+      <h3>Desert Knapweed</h3>
+      <p>Desert Knapweed, aka Volutaria, the latest noxious, invasive, fast-spreading wildflower killer.</p>
+      <img class="update-photo" src={path('images/Volutaria.jpeg')} width="680" height="464" alt="Desert knapweed, also known as Volutaria" loading="lazy" />
+
+      <h3>Where it’s growing</h3>
+      <p>The growing season has started and Volutaria has been spotted along Henderson Canyon, at the high school, and along Foresome Dr. by BSR. Except at the school, the County will look into doing some early spraying. We probably haven’t seen the real growth yet, so they’ll need to come back.</p>
+
+      <h3>Weeding classes</h3>
+      <p>For folks interested in helping, ABF will hold Volutaria and Sahara Mustard weeding classes at the Art Park again this year. Stay tuned for dates.</p>
+
+      <h3>Right of Entry</h3>
+      <p>Much of the Volutaria grows on private, unoccupied parcels. I’m working with anyone who can help to ask property owners to sign a Right of Entry (RoE) form, which gives the County permission to enter the property to weed.</p>
+      <p>On the map, we’re trying to turn all the orange parcels (Volutaria spotted, no RoE to weed) to yellow.</p>
+      <p><a href="https://cal-ipc.maps.arcgis.com/apps/mapviewer/index.html?webmap=e2444e9371cf421a8e3deec4984375c8">View the Volutaria Right of Entry map</a>. The map was updated in May 2026.</p>
+
+      <h3>Who’s coordinating the work</h3>
+      <p>There’s a group that meets monthly to discuss the state of Volutaria growth in Borrego and coordinate the attack plan. It includes San Diego County AWM (responsible for weeding commercial and residential property), Anza-Borrego Park (responsible for all weeding in the park), the California Invasive Plant Council (Cal-IPC), the U.S. Forest Service, the California Native Plant Society (CNPS), the Anza-Borrego Foundation (ABF), and your Environmental Committee.</p>
+    </article>
+
+    <article id="2026-11-25" aria-labelledby="committee-update-title">
+      <time datetime="2026-11-25">November 25, 2026</time>
+      <h2 id="committee-update-title">Environmental Committee Update</h2>
+      <p>Back by popular demand (OK, 2 people asked me) is an update on what’s happening.</p>
+      <p>–Tammy</p>
+
+      <h3>Weeding</h3>
+      <p>We’ve had some rain and the weeds are growing. Stay tuned for a follow-up email on this topic.</p>
+
+      <h3>Does the Mesquite Bosque use groundwater?</h3>
+      <img class="update-photo" src={path('images/Mesquite-trees.jpg')} width="1200" height="1073" alt="Mesquite trees in the Borrego Springs bosque" loading="lazy" />
+      <p>The Borrego Springs Watermaster is leading the work to determine whether the Mesquite Bosque is a groundwater-dependent ecosystem (GDE), as part of its responsibility for all beneficial users of groundwater.</p>
+      <p>After more than a year of meetings on whether the best available science could determine if the mesquite tree roots reach the aquifer, the board decided in August to move on from the debate without a conclusion and act as if there is a “potential GDE.” The Watermaster Technical Advisory Committee (TAC) and the Environmental Working Group (EWG) will take up the recommended next steps in their December meetings.</p>
+      <p>In parallel, BWD and the Watermaster Community Representative, working with Travis Huxman of UCI, will lead a series of community outreach workshops to get interested parties’ input. I’ll forward meeting invites when dates and times are set. I expect it to be early next year.</p>
+
+      <h3>Farmland fallowing</h3>
+      <p>Fallowing is required to transfer water rights to another property and is a Watermaster responsibility. (Idled farmland where trees have died and are left standing falls to the County.) In the upcoming year the Watermaster will evaluate adding more options for what to do with the dead trees. Today the only choices are to chip them or burn them.</p>
+
+      <h3 id="air-quality">Air quality</h3>
+      <img class="update-photo" src={path('images/Air-Quality.jpeg')} width="2071" height="1336" alt="A plume of dust rises across the desert valley in front of the mountains" loading="lazy" />
+      <p>Professors Amato Evan (UCSD) and Will Porter (UCR) continue to collect air quality data with funding from BWD. This topic needs a local champion. Volunteer needed!</p>
+    </article>
+  </div>
+</Base>
