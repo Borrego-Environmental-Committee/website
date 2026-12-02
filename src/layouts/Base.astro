@@ -6,10 +6,11 @@ import { path } from '../lib/paths';
 interface Props {
   title?: string;
   description?: string;
+  canonicalPath?: string;
 }
-const { title, description = group.description } = Astro.props;
+const { title, description = group.description, canonicalPath = Astro.url.pathname } = Astro.props;
 const pageTitle = title ? `${title} | ${group.name}` : group.name;
-const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
+const canonical = new URL(canonicalPath, Astro.site ?? Astro.url);
 const links = [
   { label: 'Home', href: path() },
   { label: 'About Us', href: path('about/') },
