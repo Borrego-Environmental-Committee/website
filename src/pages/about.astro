@@ -1,18 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
+import { path } from '../lib/paths';
 ---
-<Base title="About Us" description="The history and purpose of the Borrego Environmental Committee.">
-  <div class="shell reading page-space">
-    <h1>About Us</h1>
-    <section>
-      <h2>History</h2>
-      <p>Borrego Springs residents were frustrated by the difficulty of getting County support for local projects. Supervisor Jim Desmond created a way for interested Borregans to connect with County employees who could help move their projects forward.</p>
-      <p>Local residents identified their priorities, leading to the creation of four committees: Environmental, Infrastructure, Economic Development, and Health.</p>
-    </section>
-    <section>
-      <h2>Purpose</h2>
-      <p>The committees were created to help local residents, with the Supervisor’s support at the time, get the attention and assistance of the County employees best positioned to support their priorities.</p>
-      <p>The Environmental Committee serves as a conduit for residents to advance their own projects. Participants remain responsible for leading those projects.</p>
-    </section>
+<Base title="About Us" description="The purpose and history of the Borrego Environmental Committee." socialImage="images/Rocky-path.jpeg">
+  <div class="shell photo-page">
+    <img class="page-photo about-photo" src={path('images/Rocky-path.jpeg')} width="1600" height="1200" alt="A rocky desert slope with layers of mountains in the distance" fetchpriority="high" />
+    <div class="about-content">
+      <h1>About Us</h1>
+      <section class="about-section">
+        <div>
+          <h2>Purpose</h2>
+          <p>The Environmental Committee helps Borrego Springs residents connect with County employees who can support local environmental projects. It provides a way to bring local priorities to the County’s attention and seek help from the staff best positioned to assist.</p>
+          <p>Participants lead their own projects. The committee helps make connections and advance those efforts; it does not take on projects on behalf of others.</p>
+        </div>
+        <img class="about-detail" src={path('images/Desert-path-green-plants.jpeg')} width="600" height="800" alt="A narrow desert trail winds between green shrubs and an ocotillo" loading="lazy" />
+      </section>
+      <section class="about-section about-section-reverse">
+        <div>
+          <h2>History</h2>
+          <p>Borrego Springs residents were frustrated by the difficulty of getting County support for local projects. Supervisor Jim Desmond created the Revitalization Committees, also known as the Revite Committees, to help local residents get projects done by connecting them with County employees.</p>
+          <p>Residents identified the areas most important to the community, leading to four committees: Environmental, Infrastructure, Economic Development, and Health. The committees were established with the Supervisor’s support to help local priorities receive County attention and assistance.</p>
+        </div>
+        <img class="about-detail sheep-photo" src={path('images/3-peering-sheep.jpg')} width="648" height="861" alt="Three bighorn sheep peer over a rocky ridge against a blue sky" loading="lazy" />
+      </section>
+    </div>
   </div>
 </Base>

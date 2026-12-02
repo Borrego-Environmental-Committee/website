@@ -2,17 +2,24 @@
 import Base from '../layouts/Base.astro';
 import { group } from '../site';
 import { path } from '../lib/paths';
+import { dateLabel, updates } from '../email-updates';
+
+const [latest] = updates;
 ---
 <Base>
   <div class="shell home">
-    <img class="home-photo" src={path('images/Verbana.jpeg')} width="1600" height="1200" alt="Purple verbena growing in the desert" fetchpriority="high" />
+    <img class="page-photo home-photo" src={path('images/Verbana.jpeg')} width="1600" height="1200" alt="Purple verbena blooms below a rocky desert mountainside" fetchpriority="high" />
     <div class="reading home-copy">
-      <h1>{group.name}</h1>
+      <h1>Local projects with County support</h1>
       <p class="lead">{group.description}</p>
       <ul class="home-links">
         <li><a href={path('about/')}>About the Committee</a></li>
-        <li><a href={path('email-updates/')}>Read Email Updates</a></li>
+        <li><a class="button" href={path('email-updates/')}>Read Email Updates</a></li>
       </ul>
+      <p class="latest-update">
+        <time datetime={latest.date}>{dateLabel(latest.date)}</time>
+        <a href={path(`email-updates/#${latest.date}`)}>{latest.subject}</a>
+      </p>
     </div>
   </div>
 </Base>

@@ -7,8 +7,10 @@ interface Props {
   title?: string;
   description?: string;
   canonicalPath?: string;
+  socialImage?: string;
 }
-const { title, description = group.description, canonicalPath = Astro.url.pathname } = Astro.props;
+const { title, description = group.description, canonicalPath = Astro.url.pathname,
+  socialImage = 'images/Verbana.jpeg' } = Astro.props;
 const pageTitle = title ? `${title} | ${group.name}` : group.name;
 const canonical = new URL(canonicalPath, Astro.site ?? Astro.url);
 const links = [
@@ -29,7 +31,7 @@ const links = [
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical.href} />
-    <meta property="og:image" content={new URL(path('images/Verbana.jpeg'), canonical).href} />
+    <meta property="og:image" content={new URL(path(socialImage), canonical).href} />
     <link rel="canonical" href={canonical.href} />
     <title>{pageTitle}</title>
   </head>
@@ -37,7 +39,7 @@ const links = [
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <div class="brand">{group.name}</div>
+        <a class="brand" href={path()}>{group.name}</a>
         <nav aria-label="Main navigation">
           {links.map(({ label, href }) => (
             <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>

@@ -17,7 +17,7 @@ For GitHub Pages, run the build and verification with the same `SITE_URL` and `S
 
 ## Add an email update
 
-In `src/pages/email-updates.astro`, add the date, subject, and full message above the previous update. Add a corresponding dated link to the list at the top and give the new article a matching ID. Remove copied email formatting and recipient-specific links. Keep time-sensitive statements inside their dated updates, then check the archive layout and links on a phone.
+Add the full message as an Astro component in `src/updates/` and register its ISO date, subject, and component in `src/email-updates.ts`. The date orders the archive, creates the dated jump link, and determines the latest update on Home. Remove copied email formatting and recipient-specific links. Keep time-sensitive statements inside their dated updates, then check the archive layout and links on a phone.
 
 Use only photographs Tammy supplies. Place the optimized copies in `public/images/` and write descriptive alt text.
 
