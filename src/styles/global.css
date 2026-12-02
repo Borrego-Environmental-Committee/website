@@ -39,7 +39,7 @@ h3 { font-size: 1.1rem; line-height: 1.4; margin: 1.6rem 0 .45rem; }
 p { margin: 0 0 1rem; }
 .lead { font-size: clamp(1.08rem, 2.7vw, 1.27rem); color: var(--muted); }
 .home { padding-block: clamp(1.25rem, 4vw, 2.75rem) 4rem; }
-.home-photo { width: 100%; height: auto; max-height: 31rem; object-fit: cover; object-position: center 58%; }
+.home-photo { width: 100%; height: auto; }
 .home-copy { margin: clamp(1.85rem, 5vw, 3.5rem) auto 0; }
 .home-links { padding: 0; margin: 1.5rem 0 0; list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; font-weight: 600; }
 .page-space { padding-block: clamp(2.5rem, 7vw, 5rem); }
@@ -54,5 +54,4 @@ p { margin: 0 0 1rem; }
 @media (max-width: 36rem) {
   .shell { width: calc(100% - 2rem); }
   .header-inner { flex-direction: column; align-items: flex-start; gap: .5rem; }
-  .home-photo { aspect-ratio: 4 / 3; }
 }
